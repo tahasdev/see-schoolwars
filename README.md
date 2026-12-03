@@ -10,8 +10,6 @@
 [![PWA](https://img.shields.io/badge/PWA-Ready-5A0FC8?style=flat-square&logo=pwa&logoColor=white)](#)
 [![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?style=flat-square&logo=vite&logoColor=white)](#)
 
-![SchoolWars Preview](public/screenshot-wide.png)
-
 ## About
 
 **SchoolWars** is an isometric real-time strategy (RTS) web game built with **PixiJS v8** and **TypeScript**, reimagining classic tactical faction battles for modern desktop and mobile browsers as an installable PWA.
