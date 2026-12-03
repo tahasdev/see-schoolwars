@@ -1,5 +1,6 @@
 # SchoolWars
 
+[![License](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white)](#)
 [![PixiJS](https://img.shields.io/badge/PixiJS-v8-E91E63?style=flat-square)](#)
 
@@ -31,3 +32,7 @@ Selected core modules and interfaces from SchoolWars, provided as a reference ra
 | **Asset Pipeline**   | Parallel `import.meta.glob` loader with progress callback | [`src/core/AssetLoader.ts`](src/core/AssetLoader.ts)                                                                    |
 
 ---
+
+## License
+
+- **Open-Source (GNU AGPLv3):** Permits use in open-source projects, subject to full source code disclosure for derivative and integrated works, including network-accessible deployments. Pursuant to AGPLv3 Section 7, the **SchoolWars** name and associated marks may not be used to endorse or promote derived products without prior written permission. See [LICENSE](LICENSE).
